@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=2600&pause=900&color=36BCF7&center=true&vCenter=true&width=900&lines=Building+Production-Grade+AI+Systems;Distributed+Systems+%7C+Concurrency+%7C+LLM+Orchestration;FastAPI+%2B+Next.js+%2B+PostgreSQL+%2B+RAG;Pre-Final+Year+Integrated+M.Tech+%40+VIT+Vellore;Open+to+SWE+%2F+AI+Engineering+Internships" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=2600&pause=900&color=36BCF7&center=true&vCenter=true&width=900&lines=Building+Production-Grade+AI+Systems;Distributed+Systems+%7C+Concurrency+%7C+LLM+Orchestration;FastAPI+%2B+Next.js+%2B+PostgreSQL+%2B+RAG;Pre-Final+Year+Integrated+M.Tech+%40+VIT+Vellore;Open+to+SWE+%2F+AI+Engineering+Internships;Real-Time+Collaboration+%7C+CRDTs+%7C+Sandboxed+Execution" />
 
 </div>
 
@@ -48,7 +48,7 @@ current_focus:
 
 # 📈 Impact Highlights
 
-- 🚀 Built **2 production-grade AI SaaS platforms**
+- 🚀 Built **3 production-grade platforms** (2 AI SaaS + a real-time collaboration system)
 - ⚡ Reduced system latency by **~3x** using parallel processing
 - 🧠 Designed **13-model LLM fallback architecture**
 - 🔍 Analyze GitHub repositories in **under 30 seconds**
@@ -179,29 +179,6 @@ Streaming Response
 **Tech Stack**  
 `Python` `FastAPI` `PostgreSQL` `pgvector` `RAG` `Gemini`
 
----
-
-## 🚆 Deadlock-Free Railway Reservation System
-### Concurrent booking engine using Wound-Wait
-
-<a href="https://deadlock-prevention-wound-wait.onrender.com/">
-  <img src="https://img.shields.io/badge/Live-Demo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://github.com/ArunChandrasekar07/Deadlock-Prevention-Wound-Wait">
-  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a> 
-
-Concurrency-safe reservation platform implementing **Wound-Wait deadlock prevention**, ensuring lock safety under simultaneous bookings.
-
-### Key Features
-- 🔒 Deadlock-free booking engine
-- ⛓️ Row-level lock manager using MySQL `FOR UPDATE`
-- 🧵 Thread-safe seat allocation
-- ⚙️ Livelock-free execution
-
-**Tech Stack**  
-`PHP` `MySQL` `JavaScript`
 
 ---
 
