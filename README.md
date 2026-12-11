@@ -264,16 +264,16 @@ Streaming Response
 <br><br>
 
 <a href="https://github.com/ArunChandrasekar07?tab=followers">
-  <img src="https://img.shields.io/github/followers/ArunChandrasekar07?style=for-the-badge&logo=github&label=Followers&color=36BCF7&labelColor=0F172A"/>
+  <img src="https://img.shields.io/github/followers/ArunChandrasekar07?style=for-the-badge&logo=github&label=Followers&color=0:0F172A,50:1E3A8A,100:36BCF7"/>
 </a>
 <a href="https://github.com/ArunChandrasekar07?tab=repositories">
-  <img src="https://img.shields.io/badge/Live%20Projects-3-36BCF7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A"/>
+  <img src="https://img.shields.io/badge/Live%20Projects-3-36BCF7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0:0F172A,50:1E3A8A,100:36BCF7"/>
 </a>
 <a href="https://leetcode.com/ArunCodez">
-  <img src="https://img.shields.io/badge/CGPA-9.25%20%2F%2010-36BCF7?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0F172A"/>
+  <img src="https://img.shields.io/badge/CGPA-9.25%20%2F%2010-36BCF7?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0:0F172A,50:1E3A8A,100:36BCF7"/>
 </a>
 <a href="mailto:arun.c2023@vitstudent.ac.in">
-  <img src="https://img.shields.io/badge/Open%20To-SWE%20%2F%20AI%20Internships-36BCF7?style=for-the-badge&logo=briefcase&logoColor=white&labelColor=0F172A"/>
+  <img src="https://img.shields.io/badge/Open%20To-SWE%20%2F%20AI%20Internships-36BCF7?style=for-the-badge&logo=briefcase&logoColor=white&labelColor=0:0F172A,50:1E3A8A,100:36BCF7"/>
 </a>
 
 </div>
