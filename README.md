@@ -283,11 +283,21 @@ Concurrency-safe reservation platform implementing **Wound-Wait deadlock prevent
 <div align="center">
 
 <img height="170em" src="https://streak-stats.demolab.com?user=ArunChandrasekar07&theme=tokyonight&hide_border=true"/>
+
 <br><br>
-<p align="center">
-  <img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=ArunChandrasekar07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&card_width=400&line_height=23" alt="GitHub stats"/>
-  <img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunChandrasekar07&layout=compact&theme=tokyonight&hide_border=true&card_width=400" alt="Top languages"/>
-</p>
+
+<a href="https://github.com/ArunChandrasekar07?tab=repositories">
+  <img src="https://img.shields.io/github/followers/ArunChandrasekar07?style=for-the-badge&logo=github&label=Followers&color=36BCF7&labelColor=0F172A"/>
+</a>
+<a href="https://github.com/ArunChandrasekar07/CodeRoom">
+  <img src="https://img.shields.io/github/stars/ArunChandrasekar07/CodeRoom?style=for-the-badge&logo=github&label=CodeRoom%20Stars&color=36BCF7&labelColor=0F172A"/>
+</a>
+<a href="https://github.com/ArunChandrasekar07/CodeRoom/commits/main">
+  <img src="https://img.shields.io/github/last-commit/ArunChandrasekar07/CodeRoom?style=for-the-badge&logo=git&label=Last%20Commit&color=36BCF7&labelColor=0F172A"/>
+</a>
+<a href="https://github.com/ArunChandrasekar07?tab=repositories">
+  <img src="https://img.shields.io/github/languages/count/ArunChandrasekar07/CodeRoom?style=for-the-badge&logo=typescript&label=Languages&color=36BCF7&labelColor=0F172A"/>
+</a>
 
 </div>
 
