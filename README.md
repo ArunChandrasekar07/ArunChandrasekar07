@@ -59,6 +59,44 @@ current_focus:
 
 # 🚀 Featured Projects
 
+## 🧑‍💻 CodeRoom — Real-Time Coding Interview Platform
+### Collaborative editor, sandboxed execution, replay and AI feedback
+
+<a href="https://coderoomx.vercel.app/">
+  <img src="https://img.shields.io/badge/Live-Demo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/ArunChandrasekar07/CodeRoom">
+  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Full-stack platform where an interviewer and candidate code together live, run code safely on a server, and get a replay and an AI-written report afterwards.
+
+### Key Features
+- ⚡ Conflict-free live editing with **Yjs CRDTs over WebSockets**
+- 🧱 Sandboxed runner: Linux namespaces, resource limits, bounded queue with `429` backpressure
+- 🕵️ Server-only **hidden tests** with **HMAC-signed** verdicts (forgery-proof)
+- 🎞️ Session replay from an append-only edit log, with idle-time compression
+- 🤖 AI report: **Gemini → Groq → rule-based** fallback chain
+- 🔐 Supabase Auth, Postgres **RLS**, fail-closed room gate, owner-only replay
+- 🧪 100+ automated tests, Playwright E2E and GitHub Actions CI
+
+### Architecture
+```text
+Browser (Monaco + Yjs)
+   ↓
+Next.js on Vercel ──→ Runner (sandbox) on Render
+   ↓
+Sync Server (WebSocket) on Render
+   ↓
+Supabase (Auth + Postgres + edit log)
+```
+
+**Tech Stack**  
+`Next.js` `TypeScript` `Yjs` `WebSockets` `Node.js` `Supabase` `Docker` `Gemini`
+
+---
+
 ## 🧠 GitMind — AI Repository Intelligence Platform
 ### Analyze any public GitHub repository end-to-end with AI
 
