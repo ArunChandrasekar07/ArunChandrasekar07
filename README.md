@@ -263,17 +263,17 @@ Streaming Response
 
 <br><br>
 
-<a href="https://github.com/ArunChandrasekar07?tab=repositories">
+<a href="https://github.com/ArunChandrasekar07?tab=followers">
   <img src="https://img.shields.io/github/followers/ArunChandrasekar07?style=for-the-badge&logo=github&label=Followers&color=36BCF7&labelColor=0F172A"/>
 </a>
-<a href="https://github.com/ArunChandrasekar07/CodeRoom">
-  <img src="https://img.shields.io/github/stars/ArunChandrasekar07/CodeRoom?style=for-the-badge&logo=github&label=CodeRoom%20Stars&color=36BCF7&labelColor=0F172A"/>
-</a>
-<a href="https://github.com/ArunChandrasekar07/CodeRoom/commits/main">
-  <img src="https://img.shields.io/github/last-commit/ArunChandrasekar07/CodeRoom?style=for-the-badge&logo=git&label=Last%20Commit&color=36BCF7&labelColor=0F172A"/>
-</a>
 <a href="https://github.com/ArunChandrasekar07?tab=repositories">
-  <img src="https://img.shields.io/github/languages/count/ArunChandrasekar07/CodeRoom?style=for-the-badge&logo=typescript&label=Languages&color=36BCF7&labelColor=0F172A"/>
+  <img src="https://img.shields.io/badge/Live%20Projects-3-36BCF7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A"/>
+</a>
+<a href="https://leetcode.com/ArunCodez">
+  <img src="https://img.shields.io/badge/CGPA-9.25%20%2F%2010-36BCF7?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=0F172A"/>
+</a>
+<a href="mailto:arun.c2023@vitstudent.ac.in">
+  <img src="https://img.shields.io/badge/Open%20To-SWE%20%2F%20AI%20Internships-36BCF7?style=for-the-badge&logo=briefcase&logoColor=white&labelColor=0F172A"/>
 </a>
 
 </div>
